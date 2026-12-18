@@ -1,0 +1,17 @@
+{
+  "name": "api-caching-redis-stampede",
+  "displayName": "Redis Caching Strategies, TTL Jitter, and Stampede Prevention (Chiến lược Caching Redis, TTL Jitter và Chống Cache Stampede)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-caching-redis-stampede",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Redis Caching Strategies, TTL Jitter, and Stampede Prevention | Chiến lược Caching Redis, TTL Jitter và Chống Cache Stampede - Triển khai caching Redis tỷ lệ trúng cao với mẫu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-caching-redis-stampede (Chiến lược Caching Redis, TTL Jitter và Chống Cache Stampede) to my current task",
+    "Validate inputs and checklist for api-caching-redis-stampede"
+  ]
+}
